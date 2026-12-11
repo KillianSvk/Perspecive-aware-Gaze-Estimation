@@ -1,0 +1,4 @@
+python train.py --epochs 10 --lr-drop 8
+tensorboard --logdir runs
+python visualize.py runs/gaze_b_128in_64out_4s_2n_32b_256c/best.pt
+python train.py --evaluate runs/gaze_b_128in_64out_4s_2n_32b_256c/best.pt --eval-split test

@@ -3,3 +3,8 @@
 data_sets/*
 papers/*
 todo.txt
+
+__pycache__/
+runs/
+*.pt
+train.log
